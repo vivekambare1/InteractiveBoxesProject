@@ -1,0 +1,102 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Interactive Boxes - Frontend Task</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Interactive Boxes — Front End Task</h1>
+    <p>Click any box to expand it. Choose color and size options.</p>
+  </header>
+
+  <main class="container">
+    <section class="box" id="box-top" data-box="Top">
+      <div class="box-header">Top Box</div>
+      <div class="box-content">
+        <p class="desc">Choose color and size</p>
+        <div class="controls">
+          <div class="control-group">
+            <label>Color:</label>
+            <div class="colors">
+              <button class="color-btn" data-color="#ffcc00" style="background:#ffcc00" aria-label="Yellow"></button>
+              <button class="color-btn" data-color="#1e90ff" style="background:#1e90ff" aria-label="Blue"></button>
+              <button class="color-btn" data-color="#28a745" style="background:#28a745" aria-label="Green"></button>
+              <button class="color-btn" data-color="#d63384" style="background:#d63384" aria-label="Pink"></button>
+            </div>
+          </div>
+          <div class="control-group">
+            <label>Size:</label>
+            <div class="sizes">
+              <button class="size-btn" data-size="small">Small</button>
+              <button class="size-btn" data-size="medium">Medium</button>
+              <button class="size-btn" data-size="large">Large</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="box" id="box-middle" data-box="Middle">
+      <div class="box-header">Middle Box</div>
+      <div class="box-content">
+        <p class="desc">Choose color and size</p>
+        <div class="controls">
+          <div class="control-group">
+            <label>Color:</label>
+            <div class="colors">
+              <button class="color-btn" data-color="#ffcc00" style="background:#ffcc00" aria-label="Yellow"></button>
+              <button class="color-btn" data-color="#1e90ff" style="background:#1e90ff" aria-label="Blue"></button>
+              <button class="color-btn" data-color="#28a745" style="background:#28a745" aria-label="Green"></button>
+              <button class="color-btn" data-color="#d63384" style="background:#d63384" aria-label="Pink"></button>
+            </div>
+          </div>
+          <div class="control-group">
+            <label>Size:</label>
+            <div class="sizes">
+              <button class="size-btn" data-size="small">Small</button>
+              <button class="size-btn" data-size="medium">Medium</button>
+              <button class="size-btn" data-size="large">Large</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="box" id="box-bottom" data-box="Bottom">
+      <div class="box-header">Bottom Box</div>
+      <div class="box-content">
+        <p class="desc">Choose color and size</p>
+        <div class="controls">
+          <div class="control-group">
+            <label>Color:</label>
+            <div class="colors">
+              <button class="color-btn" data-color="#ffcc00" style="background:#ffcc00" aria-label="Yellow"></button>
+              <button class="color-btn" data-color="#1e90ff" style="background:#1e90ff" aria-label="Blue"></button>
+              <button class="color-btn" data-color="#28a745" style="background:#28a745" aria-label="Green"></button>
+              <button class="color-btn" data-color="#d63384" style="background:#d63384" aria-label="Pink"></button>
+            </div>
+          </div>
+          <div class="control-group">
+            <label>Size:</label>
+            <div class="sizes">
+              <button class="size-btn" data-size="small">Small</button>
+              <button class="size-btn" data-size="medium">Medium</button>
+              <button class="size-btn" data-size="large">Large</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <small>Created for Front End Technical Support Task — no libraries used.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

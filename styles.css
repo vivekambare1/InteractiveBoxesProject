@@ -1,0 +1,92 @@
+
+:root{
+  --bg: #f6f8fb;
+  --card: #ffffff;
+  --muted: #6b7280;
+  --accent: #1e90ff;
+  --radius: 12px;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:#111827;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+header{
+  padding:28px 20px 8px;
+  text-align:center;
+}
+header h1{margin:0;font-size:20px}
+header p{margin:6px 0 0;color:var(--muted);font-size:14px}
+
+.container{
+  max-width:900px;
+  margin:24px auto;
+  padding:0 16px 40px;
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+
+.box{
+  background:var(--card);
+  border-radius:var(--radius);
+  box-shadow:0 6px 18px rgba(17,24,39,0.06);
+  overflow:hidden;
+  transition:transform .28s ease, box-shadow .28s ease;
+  cursor:pointer;
+  border:1px solid rgba(17,24,39,0.04);
+  position:relative;
+  min-height:80px;
+}
+
+.box:hover{transform:translateY(-4px); box-shadow:0 12px 28px rgba(17,24,39,0.08)}
+
+.box-header{
+  padding:18px 20px;
+  font-weight:600;
+  font-size:16px;
+  background:linear-gradient(90deg, rgba(30,144,255,0.06), rgba(0,0,0,0));
+}
+
+.box-content{
+  padding:14px 20px;
+  display:none;
+  gap:12px;
+  align-items:flex-start;
+}
+
+.box.expanded{
+  min-height:200px;
+  transform:scale(1.01);
+}
+
+.box.expanded .box-content{display:flex; flex-direction:column}
+
+/* Controls */
+.controls{display:flex; gap:18px; flex-wrap:wrap; align-items:center}
+.control-group label{display:block; font-size:13px; color:var(--muted); margin-bottom:8px}
+.colors{display:flex;gap:8px}
+.color-btn{
+  width:34px;height:34px;border-radius:8px;border:2px solid rgba(0,0,0,0.06);
+  cursor:pointer; outline:none;
+  transition:transform .12s ease, box-shadow .12s ease;
+}
+.color-btn:focus{box-shadow:0 6px 18px rgba(17,24,39,0.08)}
+.size-btn{
+  padding:8px 12px;border-radius:8px;border:1px solid rgba(17,24,39,0.08);background:transparent;cursor:pointer;
+}
+.size-btn.active{background:var(--accent); color:white; border-color:var(--accent)}
+
+/* Responsive tweaks */
+@media (max-width:600px){
+  .controls{flex-direction:column; align-items:flex-start}
+}
+
+/* Footer */
+footer{max-width:900px;margin:8px auto 40px;text-align:center;color:var(--muted);font-size:13px}
